@@ -7,7 +7,7 @@ export const Education = () => {
       degree: "Bachelor in Information Management  ",
       institution: "Nepal Commerce Campus, Minbhawan , Kathmandu",
       location: "Nepal",
-      period: "2020 - 2024",
+      period: "2021 - 2026",
       description: "Focused on software development, algorithms, and web technologies. Built various projects as part of coursework and Internship and various management courses ",
       gpa: "CGPA: 3.70"
     },
@@ -15,7 +15,7 @@ export const Education = () => {
       degree: "Higher Secondary Education (+2)",
       institution: "Seabird International College",
       location: "Nepal",
-      period: "2018 - 2020",
+      period: "2019 - 2021",
       description: "Management Stream with accounts, Economics, Computer Science, English, Nepali, and Maths. Developed interest in programming during this time.",
       gpa: "Grade: A+"
     }

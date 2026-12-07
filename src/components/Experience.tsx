@@ -17,7 +17,7 @@ export const Experience = () => {
     },
     {
       title: "Junior Developer",
-      company: "Tech Company",
+      company: "Cosmotech International Pvt. Ltd.",
       location: "Nepal",
       period: "2022 - 2023",
       description: [
@@ -90,3 +90,4 @@ export const Experience = () => {
     </section>
   );
 };
+  
