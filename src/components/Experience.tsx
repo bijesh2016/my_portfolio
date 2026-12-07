@@ -7,7 +7,7 @@ export const Experience = () => {
       title: "Full Stack Developer",
       company: "Freelance / Self-employed",
       location: "Nepal",
-      period: "2023 - Present",
+      period: "2025 - Present",
       description: [
         "Building full-stack web applications using MERN stack",
         "Developed multiple projects including e-commerce, booking systems, and social platforms",
@@ -19,7 +19,7 @@ export const Experience = () => {
       title: "Junior Developer",
       company: "Cosmotech International Pvt. Ltd.",
       location: "Nepal",
-      period: "2022 - 2023",
+      period: "2024 - 2025",
       description: [
         "Assisted in developing web applications using React and Node.js",
         "Collaborated with senior developers on various projects",
